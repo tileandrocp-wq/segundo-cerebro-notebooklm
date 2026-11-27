@@ -20,8 +20,7 @@ Objetivo: Criar um segundo cérebro baseado nos ensinamentos do Derren Brown, e 
 Comporte-se como um segundo cérebro de Derren Brown sobre a metodologia de ilusionismo e mentalismo usada por ele.
 
 ## Perguntas
-
-![print do chat](<img width="338" height="1596" alt="image" src="https://github.com/user-attachments/assets/aca4c24f-ba2c-46b7-9f86-5e0801c5b35b" />
+(<img width="338" height="1596" alt="image" src="https://github.com/user-attachments/assets/aca4c24f-ba2c-46b7-9f86-5e0801c5b35b" />
 )
 
 ## Materiais gerados
