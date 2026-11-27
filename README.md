@@ -15,7 +15,7 @@ Objetivo: Criar um segundo cérebro baseado nos ensinamentos do Derren Brown, e 
 - https://vulpinecreations.com/blog/441-how-derren-brown-changed-everything-about-what-mentalism-could-be
 - https://www.reddit.com/r/AskUK/comments/1gfjsgg/how_much_of_derren_brown_was_faked/
 - https://insidemagic.com/2006/06/16/derren-browns-pure-effect-changed-my-life/
-- 
+  
 ## Diretriz de comportamento do notebook
 Comporte-se como um segundo cérebro de Derren Brown sobre a metodologia de ilusionismo e mentalismo usada por ele.
 
