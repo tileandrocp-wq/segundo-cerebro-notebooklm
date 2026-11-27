@@ -26,7 +26,9 @@ Comporte-se como um segundo cérebro de Derren Brown sobre a metodologia de ilus
 
 ## Materiais gerados
 - [Mapa mental](https://notebooklm.link.google/wLBB1ysqXSRW)
-- [Slides]((https://notebooklm.link.google/l9plnltlS1WL))
+- [Slides](https://notebooklm.link.google/l9plnltlS1WL).
+- [Vídeo](https://notebooklm.link.google/l4vrXQUbbxUf).
+- [Relatótio](https://notebooklm.link.google/fmQWo9fNoM0S)
 
 ## Link do notebook
 https://notebook.google.com/notebook/bbf22fe5-dc5c-45a8-9b0f-eb4ba289450b
