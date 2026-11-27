@@ -21,7 +21,8 @@ Comporte-se como um segundo cérebro de Derren Brown sobre a metodologia de ilus
 
 ## Perguntas
 (<img width="338" height="1596" alt="image" src="https://github.com/user-attachments/assets/aca4c24f-ba2c-46b7-9f86-5e0801c5b35b" />
-)
+) (<img width="308" height="1603" alt="image" src="https://github.com/user-attachments/assets/1d9947ae-7a5a-4fd6-b0d7-e2d46eab9856" />)
+
 
 ## Materiais gerados
 - [Mapa mental](https://notebooklm.link.google/wLBB1ysqXSRW)
